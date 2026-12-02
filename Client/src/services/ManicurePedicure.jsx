@@ -443,7 +443,7 @@ Please confirm your availability.`;
       {/* ================ HERO SECTION ================ */}
 
       <section
-        className={`${container} grid items-center gap-10 py-12 lg:grid-cols-2 lg:py-20`}
+        className={`${container} grid items-center gap-10 py-8 lg:grid-cols-2 lg:py-12`}
       >
 
         <div className="hero-content">
@@ -559,7 +559,7 @@ Please confirm your availability.`;
 
       {/* ================ SERVICE HIGHLIGHTS ================ */}
 
-      <section className="bg-[#F3E5E1] py-8">
+      <section className="bg-[#F3E5E1] py-5">
 
         <div className={`${container} grid grid-cols-2 gap-6 lg:grid-cols-4`}>
 
@@ -598,7 +598,7 @@ Please confirm your availability.`;
 
       <section
         id="nail-services"
-        className="scroll-mt-24 bg-white py-14 md:py-20"
+        className="scroll-mt-24 bg-white py-8 md:py-12"
       >
 
         <div className={container}>
@@ -719,7 +719,7 @@ Please confirm your availability.`;
 
       {/* ================ NAIL COLOR SELECTOR ================ */}
 
-      <section className={`${container} py-14 md:py-20`}>
+      <section className={`${container} py-8 md:py-12`}>
 
         <SectionHeading
           label="YOUR NAILS. YOUR STYLE."
@@ -841,7 +841,7 @@ Please confirm your availability.`;
 
       {/* ================ NAIL CARE PACKAGES ================ */}
 
-      <section className="bg-white py-14 md:py-20">
+      <section className="bg-white py-8 md:py-12">
 
         <div className={container}>
 
@@ -943,7 +943,7 @@ Please confirm your availability.`;
       {/* ================ NAIL CARE PROCESS ================ */}
 
       <section
-        className={`${container} grid items-center gap-10 py-14 md:py-20 lg:grid-cols-2 lg:gap-16`}
+        className={`${container} grid items-center gap-10 py-8 md:py-12 lg:grid-cols-2 lg:gap-16`}
       >
 
         <div className="reveal group aspect-4/5 max-h-155 overflow-hidden rounded-2xl">
@@ -1023,7 +1023,7 @@ Please confirm your availability.`;
 
       {/* ================ WHY CHOOSE US ================ */}
 
-      <section className="bg-white py-14 md:py-20">
+      <section className="bg-white py-8 md:py-12">
 
         <div className={container}>
 
@@ -1070,7 +1070,7 @@ Please confirm your availability.`;
 
       {/* ================ NAIL CARE QUOTE ================ */}
 
-      <section className="bg-[#F3E5E1] px-5 py-14 text-center md:py-20">
+      <section className="bg-[#F3E5E1] px-5 py-8 text-center md:py-12">
 
         <div className="reveal mx-auto max-w-3xl">
 
@@ -1096,7 +1096,7 @@ Please confirm your availability.`;
 
       {/* ================ FAQ SECTION ================ */}
 
-      <section className="mx-auto max-w-3xl px-4 py-14 sm:px-8 md:py-20">
+      <section className="mx-auto max-w-3xl px-4 py-8 sm:px-8 md:py-12">
 
         <SectionHeading
           label="EVERYTHING YOU NEED TO KNOW"
@@ -1138,7 +1138,7 @@ Please confirm your availability.`;
 
       {/* ================ BOOKING CTA ================ */}
 
-      <section className="bg-[#e8dfd0] px-5 py-16 text-center md:py-24">
+      <section className="bg-[#e8dfd0] px-5 py-10 text-center md:py-14">
 
         <div className="reveal">
 

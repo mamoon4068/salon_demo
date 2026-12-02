@@ -655,7 +655,7 @@ Please confirm availability.`;
 
       {/* ================= BOOKING CTA ================= */}
 
-      <section className="bg-[#171513] px-5 py-16 text-center md:py-24">
+      <section className="bg-[#f8f5ef] px-5 py-16 text-center md:py-24">
 
         <div className="reveal">
 
@@ -664,7 +664,7 @@ Please confirm availability.`;
             className="mx-auto text-[#D8B77A]"
           />
 
-          <h2 className="mx-auto mt-6 max-w-3xl font-serif text-4xl leading-tight text-white md:text-5xl">
+          <h2 className="mx-auto mt-6 max-w-3xl font-serif text-4xl leading-tight text-black md:text-5xl">
 
             Your Next Great Look
 
@@ -674,7 +674,7 @@ Please confirm availability.`;
 
           </h2>
 
-          <p className="mx-auto mt-5 max-w-xl text-sm leading-7 text-stone-300 sm:text-base">
+          <p className="mx-auto mt-5 max-w-xl text-sm leading-7 text-black sm:text-base">
             Ready for a fresh haircut or a completely new style?
             Book an appointment and let our stylists take care of the rest.
           </p>

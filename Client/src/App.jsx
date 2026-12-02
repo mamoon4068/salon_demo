@@ -1,4 +1,5 @@
 import { Navigate, Route, Routes } from 'react-router-dom'
+import Booking from "./papes/Booking";
 import SmoothScroll from "./components/SmoothScrolling";
 import TickerBar from './components/TickerBar'
 import Navbar from './components/Navbar'
@@ -21,12 +22,15 @@ const App = () => {
       <TickerBar />
       <Navbar />
     </>
+    
   )
 
   return (
     <>
       <Routes>
         <Route path="/" element={<Home header={header} />} />
+        <Route path="/booking" element={<><Navbar /><Booking /></>} />
+
         <Route
           path="/experts"
           element={<>{header} <Experts /></>}/>

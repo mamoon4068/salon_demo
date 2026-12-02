@@ -1,5 +1,6 @@
 
 import React, { useRef } from "react";
+import { Link } from "react-router-dom";
 import { Gift, ArrowRight } from "lucide-react";
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
@@ -72,8 +73,8 @@ const TickerBar = () => {
         <span className="hidden h-4 w-px bg-white/30 sm:block" />
 
         {/* Booking Button */}
-        <a
-          href="/booking"
+        <Link
+          to="/booking"
           className="flex items-center gap-2 text-xs 
           font-semibold text-[#c9a96e] transition-colors
           duration-300 hover:text-[#e8d2a5] sm:text-sm"
@@ -84,7 +85,7 @@ const TickerBar = () => {
             size={17}
             className="ticker-arrow"
           />
-        </a>
+        </Link>
       </div>
     </div>
   );
