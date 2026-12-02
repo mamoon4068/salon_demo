@@ -407,7 +407,7 @@ Please share appointment availability and pricing.`;
 
         <div className="hero-image relative">
 
-          <div className="group aspect-[4/5] max-h-[620px] overflow-hidden rounded-2xl bg-[#E9DFCE]">
+          <div className="group aspect-4/5 max-h-155 overflow-hidden rounded-2xl bg-[#E9DFCE]">
 
             {heroImage ? (
               <img
@@ -505,7 +505,7 @@ Please share appointment availability and pricing.`;
                 className="color-card group flex flex-col overflow-hidden rounded-2xl border border-stone-200 bg-[#F8F5EF] transition-shadow duration-300 hover:shadow-xl"
               >
 
-                <div className="relative aspect-[4/5] overflow-hidden bg-[#E9DFCE]">
+                <div className="relative aspect-4/5 overflow-hidden bg-[#E9DFCE]">
 
                   {item.image ? (
                     <img
@@ -608,7 +608,7 @@ Please share appointment availability and pricing.`;
           {/* Selected color preview */}
 
           <div
-            className="flex min-h-[260px] items-center justify-center rounded-2xl transition-colors duration-500 sm:min-h-[320px]"
+            className="flex min-h-65 items-center justify-center rounded-2xl transition-colors duration-500 sm:min-h-80"
             style={{ backgroundColor: selectedShade.color }}
           >
 
@@ -703,7 +703,7 @@ Please share appointment availability and pricing.`;
 
         <div className="mx-auto grid max-w-7xl items-center gap-10 lg:grid-cols-2 lg:gap-16">
 
-          <div className="reveal group aspect-[4/5] max-h-[650px] overflow-hidden rounded-2xl bg-[#E9DFCE]">
+          <div className="reveal group aspect-4/5 max-h-162.5 overflow-hidden rounded-2xl bg-[#E9DFCE]">
 
             {processImage ? (
               <img
@@ -885,7 +885,7 @@ Please share appointment availability and pricing.`;
 
       {/* ================= CTA SECTION ================= */}
 
-      <section className="bg-[#171513] px-5 py-16 text-center md:py-20">
+      <section className="bg-[#e8dfd0] px-5 py-16 text-center md:py-20">
 
         <div className="reveal">
 
