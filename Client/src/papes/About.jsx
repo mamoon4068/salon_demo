@@ -1,6 +1,6 @@
 
 import { useLayoutEffect, useRef } from "react";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
@@ -127,6 +127,11 @@ const faqs = [
 
 export default function About() {
   const pageRef = useRef(null);
+  const { key: navigationKey } = useLocation();
+
+  useLayoutEffect(() => {
+    window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+  }, [navigationKey]);
 
   useLayoutEffect(() => {
     const mm = gsap.matchMedia();
@@ -541,7 +546,7 @@ export default function About() {
             </div>
 
             <Link
-              to="/services"
+              to="/gallery"
               className="inline-flex items-center gap-2 text-sm font-medium border-b border-[#946c3e] pb-2 self-start sm:self-auto hover:text-[#946c3e]"
             >
               View All Services
@@ -552,7 +557,7 @@ export default function About() {
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 card-group">
             {experts.map((expert) => (
               <Link
-                to="/services"
+                to="/experts"
                 key={expert.title}
                 className="animate-card group relative overflow-hidden rounded-2xl block"
               >
