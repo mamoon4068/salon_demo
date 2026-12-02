@@ -184,11 +184,11 @@ export default function HaircutStyling() {
           gsap.from(item, {
             opacity: 0,
             y: 35,
-            duration: 0.8,
+            duration: 0.45,
             ease: "power2.out",
             scrollTrigger: {
               trigger: item,
-              start: "top 90%",
+              start: "top bottom",
               once: true,
             },
           });
@@ -339,7 +339,7 @@ Please confirm availability.`;
         {/* Hero image */}
         <div className="hero-image relative">
 
-          <div className="group relative aspect-[5/4] overflow-hidden rounded-2xl bg-[#E9DFCE] lg:aspect-[4/5]">
+          <div className="group relative aspect-5/4 overflow-hidden rounded-2xl bg-[#E9DFCE] lg:aspect-4/5">
 
             {heroImage ? (
               <img
@@ -435,7 +435,7 @@ Please confirm availability.`;
                 className="hair-card group flex flex-col overflow-hidden rounded-2xl border border-stone-200 bg-[#F8F5EF] transition-shadow duration-300 hover:shadow-xl"
               >
 
-                <div className="relative aspect-[4/5] overflow-hidden bg-[#E9DFCE]">
+                <div className="relative aspect-4/5 overflow-hidden bg-[#E9DFCE]">
 
                   {item.image ? (
                     <img
@@ -515,7 +515,7 @@ Please confirm availability.`;
 
       <section className="mx-auto grid max-w-7xl items-center gap-10 px-5 py-16 sm:px-8 md:py-24 lg:grid-cols-2 lg:gap-16">
 
-        <div className="reveal group aspect-[4/5] overflow-hidden rounded-2xl bg-[#E9DFCE]">
+        <div className="reveal group aspect-4/5 overflow-hidden rounded-2xl bg-[#E9DFCE]">
 
           {stylingImage ? (
             <img

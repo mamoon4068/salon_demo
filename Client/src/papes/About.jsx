@@ -160,12 +160,12 @@ export default function About() {
           gsap.from(item, {
             y: 45,
             opacity: 0,
-            duration: 0.85,
+            duration: 0.45,
             ease: "power2.out",
 
             scrollTrigger: {
               trigger: item,
-              start: "top 90%",
+              start: "top bottom",
               once: true,
             },
           });
@@ -176,13 +176,13 @@ export default function About() {
           gsap.from(group.querySelectorAll(".animate-card"), {
             y: 35,
             opacity: 0,
-            duration: 0.7,
-            stagger: 0.12,
+            duration: 0.45,
+            stagger: 0.06,
             ease: "power2.out",
 
             scrollTrigger: {
               trigger: group,
-              start: "top 85%",
+              start: "top bottom",
               once: true,
             },
           });

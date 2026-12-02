@@ -27,7 +27,7 @@ const services = [
   { name: "Manicure & Pedicure", path: "/services/manicurepedicure" },
 ];
 
-const Navbar = () => {
+const Navbar = ({ showAppointmentButton = true }) => {
   const [menuOpen, setMenuOpen] = useState(false);
   const [serviceOpen, setServiceOpen] = useState(false);
 
@@ -133,18 +133,20 @@ const Navbar = () => {
         </div>
 
         {/* Desktop Appointment Button */}
-        <Link
-          to="/booking"
-          onClick={closeMenu}
-          className="hidden shrink-0 items-center justify-center gap-2 
-          rounded-lg bg-linear-to-r from-[#b99a60] to-[#92703a]
-          px-4 py-3 text-sm font-semibold text-white shadow-sm 
-          transition-colors duration-200 hover:from-[#a58145] 
-          hover:to-[#76572a] lg:flex xl:px-5"
-        >
-          <CalendarDays size={19} />
-          Book Appointment
-        </Link>
+        {showAppointmentButton && (
+          <Link
+            to="/booking"
+            onClick={closeMenu}
+            className="hidden shrink-0 items-center justify-center gap-2
+            rounded-lg bg-linear-to-r from-[#b99a60] to-[#92703a]
+            px-4 py-3 text-sm font-semibold text-white shadow-sm
+            transition-colors duration-200 hover:from-[#a58145]
+            hover:to-[#76572a] lg:flex xl:px-5"
+          >
+            <CalendarDays size={19} />
+            Book Appointment
+          </Link>
+        )}
 
         {/* Mobile Menu Button */}
         <button
@@ -228,16 +230,18 @@ const Navbar = () => {
             ))}
 
             {/* Mobile Appointment Button */}
-            <Link
-              to="/booking"
-              onClick={closeMenu}
-              className="mt-3 flex w-full items-center justify-center 
-              gap-2 rounded-lg bg-linear-to-r from-[#b99a60] 
-              to-[#92703a] px-5 py-3.5 text-sm font-semibold text-white"
-            >
-              <CalendarDays size={19} />
-              Book Appointment
-            </Link>
+            {showAppointmentButton && (
+              <Link
+                to="/booking"
+                onClick={closeMenu}
+                className="mt-3 flex w-full items-center justify-center
+                gap-2 rounded-lg bg-linear-to-r from-[#b99a60]
+                to-[#92703a] px-5 py-3.5 text-sm font-semibold text-white"
+              >
+                <CalendarDays size={19} />
+                Book Appointment
+              </Link>
+            )}
           </div>
         </div>
       )}

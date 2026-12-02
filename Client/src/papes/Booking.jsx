@@ -105,18 +105,16 @@ export default function Booking() {
           gsap.from(".booking-field", {
             y: 20,
             opacity: 0,
-            duration: 0.6,
-            stagger: 0.1,
-            delay: 0.3,
+            duration: 0.45,
+            stagger: 0.05,
             ease: "power2.out",
           });
 
           gsap.from(".booking-feature", {
             y: 20,
             opacity: 0,
-            duration: 0.7,
-            stagger: 0.1,
-            delay: 0.4,
+            duration: 0.45,
+            stagger: 0.05,
             ease: "power2.out",
           });
         }

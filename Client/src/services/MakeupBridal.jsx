@@ -302,11 +302,11 @@ export default function MakeupBridal() {
           gsap.from(item, {
             opacity: 0,
             y: 35,
-            duration: 0.8,
+            duration: 0.45,
             ease: "power2.out",
             scrollTrigger: {
               trigger: item,
-              start: "top 90%",
+              start: "top bottom",
               once: true,
             },
           });
@@ -495,7 +495,7 @@ Please share availability and further details.`;
 
         <div className="hero-image relative">
 
-          <div className="group aspect-[4/5] max-h-162.5 overflow-hidden rounded-2xl">
+          <div className="group aspect-4/5 max-h-162.5 overflow-hidden rounded-2xl">
 
             <MakeupImage
               src={heroImage}
@@ -595,7 +595,7 @@ Please share availability and further details.`;
                 className="makeup-card group flex flex-col overflow-hidden rounded-2xl border border-stone-200 bg-[#F8F5EF] transition-shadow duration-300 hover:shadow-xl"
               >
 
-                <div className="relative aspect-[4/5] overflow-hidden">
+                <div className="relative aspect-4/5 overflow-hidden">
 
                   <MakeupImage
                     src={item.image}
@@ -820,7 +820,7 @@ Please share availability and further details.`;
 
               <div
                 key={item.title}
-                className="reveal group relative aspect-[3/4] overflow-hidden rounded-2xl"
+                className="reveal group relative aspect-3/4 overflow-hidden rounded-2xl"
               >
 
                 <MakeupImage
@@ -828,7 +828,7 @@ Please share availability and further details.`;
                   alt={item.title}
                 />
 
-                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent" />
+                <div className="absolute inset-0 bg-linear-to-t from-black/80 via-transparent to-transparent" />
 
                 <div className="absolute bottom-0 left-0 right-0 p-5 text-white transition-transform duration-300 motion-safe:group-hover:-translate-y-2">
 
@@ -859,7 +859,7 @@ Please share availability and further details.`;
         className={`${container} grid items-center gap-10 py-14 md:py-20 lg:grid-cols-2 lg:gap-16`}
       >
 
-        <div className="reveal group aspect-[4/5] max-h-[650px] overflow-hidden rounded-2xl">
+        <div className="reveal group aspect-4/5 max-h-162.5 overflow-hidden rounded-2xl">
 
           <MakeupImage
             src={processImage}
@@ -1046,7 +1046,7 @@ Please share availability and further details.`;
 
       {/* ================ BOOKING CTA ================ */}
 
-      <section className="bg-[#171513] px-5 py-16 text-center md:py-24">
+      <section className="bg-[#e8dfd0] px-5 py-16 text-center md:py-24">
 
         <div className="reveal">
 
@@ -1065,7 +1065,7 @@ Please share availability and further details.`;
 
           </h2>
 
-          <p className="mx-auto mt-5 max-w-lg text-sm leading-7 text-stone-300 sm:text-base">
+          <p className="mx-auto mt-5 max-w-lg text-sm leading-7 text-white sm:text-base">
             Let us be a part of your most beautiful moments.
             Book your bridal consultation and discover a look
             created especially for you.

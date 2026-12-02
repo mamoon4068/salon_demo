@@ -15,7 +15,7 @@ export default function SmoothScroll() {
     if (reducedMotion) return;
 
     const lenis = new Lenis({
-      duration: 1.2,
+      duration: 0.6,
       smoothWheel: true,
       wheelMultiplier: 1,
       touchMultiplier: 1,

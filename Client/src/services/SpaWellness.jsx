@@ -344,11 +344,11 @@ export default function SpaWellness() {
             gsap.from(item, {
               opacity: 0,
               y: 30,
-              duration: 0.8,
+              duration: 0.45,
               ease: "power2.out",
               scrollTrigger: {
                 trigger: item,
-                start: "top 90%",
+                start: "top bottom",
                 once: true,
               },
             });

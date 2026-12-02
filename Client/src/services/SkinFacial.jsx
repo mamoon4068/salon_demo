@@ -267,11 +267,11 @@ export default function SkinFacial() {
           gsap.from(item, {
             opacity: 0,
             y: 35,
-            duration: 0.8,
+            duration: 0.45,
             ease: "power2.out",
             scrollTrigger: {
               trigger: item,
-              start: "top 90%",
+              start: "top bottom",
               once: true,
             },
           });
@@ -439,7 +439,7 @@ Please share your appointment availability.`;
 
         <div className="hero-image relative">
 
-          <div className="group aspect-[5/4] max-h-[620px] overflow-hidden rounded-2xl lg:aspect-[4/5]">
+          <div className="group aspect-5/4 max-h-155 overflow-hidden rounded-2xl lg:aspect-4/5">
 
             <FacialImage
               src={heroImage}
@@ -532,7 +532,7 @@ Please share your appointment availability.`;
                 className="facial-card group flex flex-col overflow-hidden rounded-2xl border border-stone-200 bg-[#F8F5EF] transition-shadow duration-300 hover:shadow-xl"
               >
 
-                <div className="relative aspect-[4/3] overflow-hidden">
+                <div className="relative aspect-4/3 overflow-hidden">
 
                   <FacialImage
                     src={item.image}
@@ -726,7 +726,7 @@ Please share your appointment availability.`;
           className={`${container} grid items-center gap-10 lg:grid-cols-2 lg:gap-16`}
         >
 
-          <div className="reveal group aspect-[4/5] max-h-[600px] overflow-hidden rounded-2xl">
+          <div className="reveal group aspect-4/5 max-h-150 overflow-hidden rounded-2xl">
 
             <FacialImage
               src={processImage}
@@ -970,7 +970,7 @@ Please share your appointment availability.`;
 
       {/* ================= BOOKING CTA ================= */}
 
-      <section className="bg-[#171513] px-5 py-16 text-center md:py-24">
+      <section className="bg-[#e8dfd0] px-5 py-16 text-center md:py-24">
 
         <div className="reveal">
 
@@ -989,7 +989,7 @@ Please share your appointment availability.`;
 
           </h2>
 
-          <p className="mx-auto mt-5 max-w-lg text-sm leading-7 text-stone-300 sm:text-base">
+          <p className="mx-auto mt-5 max-w-lg text-sm leading-7 text-white sm:text-base">
             Take a moment for yourself. Enjoy personalized facial
             care and a relaxing salon experience with Delux Salon.
           </p>

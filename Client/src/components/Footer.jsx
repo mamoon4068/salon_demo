@@ -56,7 +56,7 @@ const Footer = () => {
     if (!email.trim()) return;
 
     // Connect newsletter API here
-    setMessage("Newsletter subscription is coming soon.");
+    setMessage("Thank you for your interest! Stay tuned for exciting updates.");
   };
 
   const linkStyle =
@@ -107,7 +107,7 @@ const Footer = () => {
                 required
                 className="min-w-0 w-full rounded-md bg-white
                 px-4 py-3 text-sm text-[#171717] outline-none
-                focus:ring-2 focus:ring-[#c9a96e]
+                focus:ring-2 focus:ring-[#b99a60]
                 sm:rounded-r-none"
               />
 
@@ -128,7 +128,7 @@ const Footer = () => {
             {message && (
               <p
                 role="status"
-                className="mt-2 text-xs text-[#c9a96e]"
+                className="mt-2 text-xs text-[#0fe18a]"
               >
                 {message}
               </p>

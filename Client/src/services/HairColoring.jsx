@@ -227,11 +227,11 @@ export default function HairColoring() {
           gsap.from(item, {
             opacity: 0,
             y: 40,
-            duration: 0.8,
+            duration: 0.45,
             ease: "power2.out",
             scrollTrigger: {
               trigger: item,
-              start: "top 90%",
+              start: "top bottom",
               once: true,
             },
           });
@@ -898,7 +898,7 @@ Please share appointment availability and pricing.`;
             </span>
           </h2>
 
-          <p className="mx-auto mt-5 max-w-lg text-sm leading-7 text-stone-300 sm:text-base">
+          <p className="mx-auto mt-5 max-w-lg text-sm leading-7 text-white sm:text-base">
             Let our professional colorists help you find a beautiful
             shade that reflects who you are.
           </p>
