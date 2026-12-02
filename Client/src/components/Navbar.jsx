@@ -10,10 +10,11 @@ import {
 
 // Navigation links
 const navLinks = [
+   { name: "About", path: "/about" },
   { name: "Our Experts", path: "/experts" },
-  { name: "Gallery", path: "/gallery" },
   { name: "Membership", path: "/membership" },
-  { name: "About", path: "/about" },
+   { name: "Gallery", path: "/gallery" },
+ 
 ];
 
 // Services dropdown

@@ -245,10 +245,10 @@ const subtitle =
   "text-xs font-semibold tracking-[3px] text-[#94703D]";
 
 const primaryBtn =
-  "inline-flex items-center justify-center gap-3 rounded-lg bg-[#35432C] px-6 py-4 text-sm font-medium text-white transition-colors duration-300 hover:bg-[#171513]";
+  "inline-flex items-center justify-center gap-3 rounded-lg bg-black px-6 py-4 text-sm font-medium text-white transition-colors duration-300 hover:bg-white hover:text-black sm:px-8 sm:py-5 sm:text-base";
 
 const inputClass =
-  "w-full min-w-0 rounded-lg border border-stone-300 px-4 py-3 text-sm outline-none focus:border-[#65745A] focus:ring-1 focus:ring-[#65745A]";
+  "w-full min-w-0 rounded-lg border border-stone-300 px-4 py-3 text-sm outline-none focus:border-[#c9a96e] focus:ring-1 focus:ring-[#c9a96e]";
 
 // Reusable image component
 function SpaImage({ src, alt, hero = false }) {
@@ -467,7 +467,7 @@ Please confirm your availability.`;
 
             Relax Your Body.
 
-            <span className="block text-[#65745A]">
+            <span className="block text-[#c9a96e]">
               Renew Your Soul.
             </span>
 
@@ -496,14 +496,14 @@ Please confirm your availability.`;
             <button
               type="button"
               onClick={() => openBooking()}
-              className="rounded-lg border border-[#65745A] px-6 py-4 text-sm font-medium text-[#35432C] transition-colors hover:bg-[#35432C] hover:text-white"
+              className="rounded-lg border border-[#c9a96e] px-6 py-4 text-sm font-medium text-[#35432C] transition-colors hover:bg-[#c9a96e] hover:text-white"
             >
               Book Appointment
             </button>
 
           </div>
 
-          <div className="mt-8 flex flex-wrap gap-x-5 gap-y-3 text-xs text-stone-600 sm:text-sm">
+          <div className="mt-8 flex flex-wrap gap-x-5 gap-y-3 text-xs text-[#c9a96e] sm:text-sm">
 
             {[
               "For Men & Women",
@@ -517,7 +517,7 @@ Please confirm your availability.`;
               >
                 <Check
                   size={17}
-                  className="text-[#65745A]"
+                  className="text-[#c9a96e]"
                 />
 
                 {item}
@@ -534,7 +534,7 @@ Please confirm your availability.`;
 
         <div className="hero-image relative">
 
-          <div className="group aspect-[5/4] max-h-[620px] overflow-hidden rounded-2xl lg:aspect-[4/5]">
+          <div className="group aspect-5/4 max-h-155 overflow-hidden rounded-2xl lg:aspect-4/5">
 
             <SpaImage
               src={heroImage}
@@ -544,7 +544,7 @@ Please confirm your availability.`;
 
           </div>
 
-          <div className="absolute bottom-4 left-4 right-4 rounded-xl bg-[#35432C]/95 p-5 text-white sm:right-auto">
+          <div className="absolute bottom-4 left-4 right-4 rounded-xl bg-black p-5 text-white sm:right-auto">
 
             <p className="flex items-center gap-2 text-xs text-[#D8B77A]">
 
@@ -566,7 +566,7 @@ Please confirm your availability.`;
 
       {/* ================ WELLNESS HIGHLIGHTS ================ */}
 
-      <section className="bg-[#E8EBE2] py-8">
+      <section className="bg-[#c9a96e] py-8">
 
         <div className={`${container} grid grid-cols-2 gap-6 lg:grid-cols-4`}>
 
@@ -587,10 +587,10 @@ Please confirm your availability.`;
 
                 <Icon
                   size={30}
-                  className="shrink-0 text-[#65745A]"
+                  className="shrink-0 text-white"
                 />
 
-                <h3 className="text-sm font-medium text-[#35432C] sm:text-base">
+                <h3 className="text-sm font-medium text-white sm:text-base">
                   {item.title}
                 </h3>
 
@@ -636,8 +636,8 @@ Please confirm your availability.`;
                 onClick={() => setCategory(item)}
                 className={`rounded-full border px-5 py-3 text-sm font-medium transition-colors duration-300 ${
                   category === item
-                    ? "border-[#35432C] bg-[#35432C] text-white"
-                    : "border-stone-300 text-stone-600 hover:border-[#65745A] hover:text-[#35432C]"
+                    ? "border-[#35432C] bg-[#0c0c0c] text-white"
+                    : "border-stone-300 text-stone-600 hover:border-[#c9a96e] hover:text-[#35432C]"
                 }`}
               >
 
@@ -663,7 +663,7 @@ Please confirm your availability.`;
                 className="spa-card group flex flex-col overflow-hidden rounded-2xl border border-stone-200 bg-[#F8F5EF] transition-shadow duration-300 hover:shadow-xl"
               >
 
-                <div className="relative aspect-[4/3] overflow-hidden">
+                <div className="relative aspect-4/3 overflow-hidden">
 
                   <SpaImage
                     src={item.image}
@@ -680,7 +680,7 @@ Please confirm your availability.`;
 
                 <div className="flex flex-1 flex-col p-5">
 
-                  <p className="flex items-center gap-2 text-xs text-stone-500">
+                  <p className="flex items-center gap-2 text-xs text-black">
 
                     <Clock size={15} />
 
@@ -714,7 +714,7 @@ Please confirm your availability.`;
                       type="button"
                       aria-label={`Book ${item.name}`}
                       onClick={() => openBooking(item)}
-                      className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#35432C] text-white transition-colors hover:bg-[#94703D]"
+                      className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-black text-white transition-colors hover:bg-[#94703D]"
                     >
 
                       <ArrowUpRight size={22} />
@@ -761,7 +761,7 @@ Please confirm your availability.`;
               key={item.name}
               className={`reveal relative flex flex-col rounded-2xl border p-6 transition-shadow duration-300 hover:shadow-xl sm:p-8 ${
                 item.popular
-                  ? "border-[#D8B77A] bg-[#35432C] text-white shadow-lg"
+                  ? "border-[#D8B77A] bg-black text-white shadow-lg"
                   : "border-[#D8B77A]/50 bg-white"
               }`}
             >
@@ -835,7 +835,7 @@ Please confirm your availability.`;
                       className={`mt-1 shrink-0 ${
                         item.popular
                           ? "text-[#D8B77A]"
-                          : "text-[#65745A]"
+                          : "text-black"
                       }`}
                     />
 
@@ -853,7 +853,7 @@ Please confirm your availability.`;
                 className={`flex w-full items-center justify-center gap-3 rounded-lg px-4 py-4 text-sm font-semibold transition-colors ${
                   item.popular
                     ? "bg-[#D8B77A] text-black hover:bg-white"
-                    : "bg-[#35432C] text-white hover:bg-[#171513]"
+                    : "bg-black text-white hover:bg-[#a4a4a1]"
                 }`}
               >
 
@@ -879,7 +879,7 @@ Please confirm your availability.`;
           className={`${container} grid items-center gap-10 lg:grid-cols-2 lg:gap-16`}
         >
 
-          <div className="reveal group aspect-[4/5] max-h-[620px] overflow-hidden rounded-2xl">
+          <div className="reveal group aspect-4/5 max-h-155 overflow-hidden rounded-2xl">
 
             <SpaImage
               src={processImage}
@@ -898,7 +898,7 @@ Please confirm your availability.`;
 
               Escape The Everyday.
 
-              <span className="block text-[#65745A]">
+              <span className="block text-black">
                 Embrace The Calm.
               </span>
 
@@ -919,7 +919,7 @@ Please confirm your availability.`;
                   className="group flex items-start gap-4 sm:gap-5"
                 >
 
-                  <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-[#65745A]/40 bg-[#E8EBE2] font-serif text-xl text-[#35432C] transition-colors group-hover:bg-[#35432C] group-hover:text-white sm:h-14 sm:w-14">
+                  <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-black bg-[#E8EBE2] font-serif text-xl text-black transition-colors group-hover:bg-black group-hover:text-white sm:h-14 sm:w-14">
 
                     0{index + 1}
 
@@ -983,7 +983,7 @@ Please confirm your availability.`;
                 className="reveal group rounded-2xl border border-stone-200 bg-white p-6 transition-shadow duration-300 hover:shadow-lg"
               >
 
-                <div className="mb-5 flex h-14 w-14 items-center justify-center rounded-xl bg-[#E8EBE2] text-[#65745A] transition-colors group-hover:bg-[#35432C] group-hover:text-[#D8B77A]">
+                <div className="mb-5 flex h-14 w-14 items-center justify-center rounded-xl bg-[#E8EBE2] text-[black] transition-colors group-hover:bg-black group-hover:text-[#D8B77A]">
 
                   <Icon size={28} />
 
@@ -1008,23 +1008,23 @@ Please confirm your availability.`;
 
       {/* ================ WELLNESS QUOTE ================ */}
 
-      <section className="bg-[#E8EBE2] px-5 py-14 text-center md:py-20">
+      <section className="bg-[#e8dfd0] px-5 py-14 text-center md:py-20">
 
         <div className="reveal mx-auto max-w-3xl">
 
           <Leaf
             size={40}
-            className="mx-auto text-[#65745A]"
+            className="mx-auto text-[#c9a96e]"
           />
 
-          <h2 className="mt-5 font-serif text-3xl leading-relaxed text-[#35432C] sm:text-4xl lg:text-5xl">
+          <h2 className="mt-5 font-serif text-3xl leading-relaxed text-[white] sm:text-4xl lg:text-5xl">
 
             Taking Care Of Yourself Is Not A Luxury.
             It's A Part Of Living Well.
 
           </h2>
 
-          <p className="mt-5 text-xs font-medium tracking-[3px] text-[#65745A]">
+          <p className="mt-5 text-xs font-medium tracking-[3px] text-[#c9a96e]">
 
             DELUX SALON & WELLNESS
 
@@ -1060,7 +1060,7 @@ Please confirm your availability.`;
 
                 <ChevronDown
                   size={20}
-                  className="shrink-0 text-[#65745A] transition-transform duration-300 group-open:rotate-180"
+                  className="shrink-0 text-[#e5eae1] transition-transform duration-300 group-open:rotate-180"
                 />
 
               </summary>
@@ -1081,7 +1081,7 @@ Please confirm your availability.`;
 
       {/* ================ BOOKING CTA ================ */}
 
-      <section className="bg-[#35432C] px-5 py-16 text-center md:py-24">
+      <section className="bg-[#e8dfd0] px-5 py-16 text-center md:py-24">
 
         <div className="reveal">
 
@@ -1100,7 +1100,7 @@ Please confirm your availability.`;
 
           </h2>
 
-          <p className="mx-auto mt-5 max-w-lg text-sm leading-7 text-stone-200 sm:text-base">
+          <p className="mx-auto mt-5 max-w-lg text-sm leading-7 text-white sm:text-base">
 
             Leave the busy world behind for a while. Discover your
             own moment of relaxation with our spa and wellness services.

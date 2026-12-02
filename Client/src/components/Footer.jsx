@@ -42,7 +42,7 @@ const socialLinks = [
    {
     icon: FaWhatsapp,
     name: "whatsapp",
-    url: import.meta.env.VITE_YOUTUBE_URL,
+    url: import.meta.env.VITE_WHATSAPP_URL,
   },
 ];
 
@@ -177,7 +177,7 @@ const Footer = () => {
 
               <p className="text-sm leading-relaxed text-white/70">
                 {import.meta.env.VITE_SALON_ADDRESS ||
-                  "Visit our salon"}
+                  "Simri Bhaktiarpur, Kasimpur, Bihar, India"}
               </p>
             </div>
 
@@ -188,11 +188,11 @@ const Footer = () => {
               />
 
               <a
-                href={`tel:${import.meta.env.VITE_SALON_PHONE || ""}`}
+                href={`tel:${import.meta.env.VITE_SALON_PHONE || "+91 9217-232-660"}`}
                 className={linkStyle}
               >
                 {import.meta.env.VITE_SALON_PHONE ||
-                  "Contact our team"}
+                  "+91 9217-232-660"}
               </a>
             </div>
 
@@ -203,11 +203,11 @@ const Footer = () => {
               />
 
               <a
-                href={`mailto:${import.meta.env.VITE_SALON_EMAIL || ""}`}
+                href={`mailto:${import.meta.env.VITE_SALON_EMAIL || "support@earthix.in"}`}
                 className={`${linkStyle} break-all`}
               >
                 {import.meta.env.VITE_SALON_EMAIL ||
-                  "Email our team"}
+                  "support@earthix.in"}
               </a>
             </div>
 

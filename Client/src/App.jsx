@@ -1,4 +1,5 @@
 import { Navigate, Route, Routes } from 'react-router-dom'
+import SmoothScroll from "./components/SmoothScrolling";
 import TickerBar from './components/TickerBar'
 import Navbar from './components/Navbar'
 import Home from './papes/Home'
@@ -16,6 +17,7 @@ import ManicurePedicure from './services/ManicurePedicure'
 const App = () => {
   const header = (
     <>
+       <SmoothScroll />
       <TickerBar />
       <Navbar />
     </>

@@ -530,7 +530,7 @@ Please confirm your availability.`;
 
         <div className="hero-image relative">
 
-          <div className="group aspect-[4/5] max-h-[620px] overflow-hidden rounded-2xl">
+          <div className="group aspect-4/5 max-h-155 overflow-hidden rounded-2xl">
 
             <NailImage
               src={heroImage}
@@ -649,7 +649,7 @@ Please confirm your availability.`;
                 className="nail-card group flex flex-col overflow-hidden rounded-2xl border border-stone-200 bg-[#F8F5EF] transition-shadow duration-300 hover:shadow-xl"
               >
 
-                <div className="relative aspect-[4/3] overflow-hidden">
+                <div className="relative aspect-4/3 overflow-hidden">
 
                   <NailImage
                     src={item.image}
@@ -731,7 +731,7 @@ Please confirm your availability.`;
 
           {/* Selected nail color preview */}
 
-          <div className="flex min-h-[280px] flex-col items-center justify-center rounded-2xl bg-[#F3E5E1] p-6 sm:min-h-[350px]">
+          <div className="flex min-h-70 flex-col items-center justify-center rounded-2xl bg-[#F3E5E1] p-6 sm:min-h-87.5">
 
             <div className="flex items-end justify-center gap-3 sm:gap-5">
 
@@ -946,7 +946,7 @@ Please confirm your availability.`;
         className={`${container} grid items-center gap-10 py-14 md:py-20 lg:grid-cols-2 lg:gap-16`}
       >
 
-        <div className="reveal group aspect-[4/5] max-h-[620px] overflow-hidden rounded-2xl">
+        <div className="reveal group aspect-4/5 max-h-155 overflow-hidden rounded-2xl">
 
           <NailImage
             src={processImage}
@@ -1138,7 +1138,7 @@ Please confirm your availability.`;
 
       {/* ================ BOOKING CTA ================ */}
 
-      <section className="bg-[#171513] px-5 py-16 text-center md:py-24">
+      <section className="bg-[#e8dfd0] px-5 py-16 text-center md:py-24">
 
         <div className="reveal">
 
@@ -1157,7 +1157,7 @@ Please confirm your availability.`;
 
           </h2>
 
-          <p className="mx-auto mt-5 max-w-lg text-sm leading-7 text-stone-300 sm:text-base">
+          <p className="mx-auto mt-5 max-w-lg text-sm leading-7 text-white sm:text-base">
             Pamper yourself from tips to toes with our professional
             manicure, pedicure and nail art services.
           </p>
