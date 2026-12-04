@@ -262,7 +262,7 @@ export default function Booking() {
 
           {/* Left Side */}
 
-          <div className="booking-left overflow-hidden rounded-3xl bg-[#201c19] text-white lg:flex lg:flex-col lg:self-stretch lg:[contain:size]">
+          <div className="booking-left overflow-hidden rounded-3xl bg-[#201c19] text-white lg:flex lg:flex-col lg:self-stretch lg:contain-[size]">
 
             {/* Salon Image */}
 
