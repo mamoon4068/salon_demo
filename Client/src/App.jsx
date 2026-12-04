@@ -29,7 +29,7 @@ const App = () => {
     <>
       <Routes>
         <Route path="/" element={<Home header={header} />} />
-        <Route path="/booking" element={<><Navbar showAppointmentButton={false} /><Booking /></>} />
+        <Route path="/booking" element={<><Navbar showAppointmentButton={false} centerLinks /><Booking /></>} />
 
         <Route
           path="/experts"

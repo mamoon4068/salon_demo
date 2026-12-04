@@ -6,7 +6,7 @@ import { useGSAP } from "@gsap/react";
 import {
   User,
   Phone,
-  MapPin,
+  Clock,
   Scissors,
   Sparkles,
   CalendarDays,
@@ -63,7 +63,7 @@ const initialForm = {
   fullName: "",
   mobile: "",
   services: [],
-  address: "",
+  preferredTime: "",
 };
 
 export default function Booking() {
@@ -169,8 +169,8 @@ export default function Booking() {
       return;
     }
 
-    if (form.address.trim().length < 5) {
-      setError("Please enter your complete address.");
+    if (!form.preferredTime) {
+      setError("Please select your preferred appointment time.");
       return;
     }
 
@@ -187,7 +187,7 @@ export default function Booking() {
       `Full Name: ${form.fullName.trim()}`,
       `Mobile Number: +91 ${form.mobile}`,
       `Services: ${form.services.join(", ")}`,
-      `Address: ${form.address.trim()}`,
+      `Preferred Appointment Time: ${form.preferredTime}`,
       "",
       "Please confirm my appointment availability.",
     ].join("\n");
@@ -262,16 +262,16 @@ export default function Booking() {
 
           {/* Left Side */}
 
-          <div className="booking-left overflow-hidden rounded-3xl bg-[#201c19] text-white">
+          <div className="booking-left overflow-hidden rounded-3xl bg-[#201c19] text-white lg:flex lg:flex-col lg:self-stretch lg:[contain:size]">
 
             {/* Salon Image */}
 
             {bookingImage && (
-              <div className="group relative overflow-hidden">
+              <div className="group relative overflow-hidden lg:min-h-0 lg:flex-1">
                 <img
                   src={bookingImage}
                   alt="Deluxe Salon interior"
-                  className="h-64 w-full object-cover transition-transform duration-700 motion-safe:group-hover:scale-105 sm:h-80"
+                  className="h-64 w-full object-cover transition-transform duration-700 motion-safe:group-hover:scale-105 sm:h-80 lg:absolute lg:inset-0 lg:h-full"
                 />
 
                 <div className="absolute inset-0 bg-linear-to-t from-[#201c19] via-transparent to-transparent" />
@@ -284,7 +284,7 @@ export default function Booking() {
 
             {/* Salon Information */}
 
-            <div className="p-6 sm:p-9">
+            <div className="p-6 sm:p-9 lg:overflow-y-auto">
               <span className="text-xs uppercase tracking-[3px] text-[#c9a96e]">
                 Hair • Beauty • Wellness
               </span>
@@ -514,34 +514,32 @@ export default function Booking() {
                 )}
               </fieldset>
 
-              {/* Address */}
+              {/* Preferred Appointment Time */}
 
               <div className="booking-field">
                 <label
-                  htmlFor="address"
+                  htmlFor="preferredTime"
                   className="mb-2 block text-sm font-medium"
                 >
-                  Address
+                  Preferred Appointment Time
                   <span className="ml-1 text-red-500">*</span>
                 </label>
 
                 <div className="relative">
-                  <MapPin
+                  <Clock
                     size={19}
-                    className="absolute left-4 top-4 text-[#946c3e]"
+                    aria-hidden="true"
+                    className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-[#946c3e]"
                   />
 
-                  <textarea
-                    id="address"
-                    name="address"
-                    value={form.address}
+                  <input
+                    type="time"
+                    id="preferredTime"
+                    name="preferredTime"
+                    value={form.preferredTime}
                     onChange={handleChange}
-                    placeholder="Enter your complete address"
-                    autoComplete="street-address"
-                    rows={4}
-                    maxLength={300}
                     required
-                    className={`${inputStyle} resize-y`}
+                    className={inputStyle}
                   />
                 </div>
               </div>

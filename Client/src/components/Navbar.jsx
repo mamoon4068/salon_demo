@@ -27,7 +27,7 @@ const services = [
   { name: "Manicure & Pedicure", path: "/services/manicurepedicure" },
 ];
 
-const Navbar = ({ showAppointmentButton = true }) => {
+const Navbar = ({ showAppointmentButton = true, centerLinks = false }) => {
   const [menuOpen, setMenuOpen] = useState(false);
   const [serviceOpen, setServiceOpen] = useState(false);
 
@@ -48,11 +48,11 @@ const Navbar = ({ showAppointmentButton = true }) => {
   return (
     <header className="relative z-50 w-full bg-[#faf7f2] border-b border-[#e7ded0]">
 
-      <nav className="mx-auto flex max-w-[1600px] items-center 
-      justify-between gap-5 px-4 py-3 sm:px-6 lg:px-8 xl:px-12">
+      <nav className={`mx-auto flex max-w-[1600px] items-center
+      justify-between gap-5 px-4 py-3 sm:px-6 lg:px-8 xl:px-12 ${centerLinks ? "lg:grid lg:grid-cols-[1fr_auto_1fr]" : ""}`}>
 
         {/* Logo */}
-        <Link to="/" onClick={closeMenu} className="shrink-0">
+        <Link to="/" onClick={closeMenu} className="shrink-0 justify-self-start">
           <h1 className="font-serif text-[28px] font-semibold 
           leading-none tracking-tight text-[#171717] sm:text-[34px]">
             Deluxe{" "}
