@@ -510,7 +510,7 @@
 // export default Experts;
 
 
-import { useRef, useState } from "react";
+import { useLayoutEffect, useRef, useState } from "react";
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import { Link } from "react-router-dom";
@@ -625,6 +625,10 @@ const features = [
 ];
 
 const Experts = () => {
+  useLayoutEffect(() => {
+    window.scrollTo({ top: 0, behavior: "instant" });
+  }, []);
+
   const [activeCategory, setActiveCategory] =
     useState("All Experts");
 

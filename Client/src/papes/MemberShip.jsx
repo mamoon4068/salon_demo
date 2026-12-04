@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import {
   Crown,
   Gem,
@@ -108,6 +108,10 @@ const faqs = [
 ];
 
 export default function Membership() {
+  useLayoutEffect(() => {
+    window.scrollTo({ top: 0, behavior: "instant" });
+  }, []);
+
   const pageRef = useRef(null);
   const dialogRef = useRef(null);
 

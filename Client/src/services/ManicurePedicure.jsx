@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import {
   Hand,
   Footprints,
@@ -283,6 +283,10 @@ function SectionHeading({ label, title, description }) {
 }
 
 export default function ManicurePedicure() {
+  useLayoutEffect(() => {
+    window.scrollTo({ top: 0, behavior: "instant" });
+  }, []);
+
   const pageRef = useRef(null);
   const cardsRef = useRef(null);
   const dialogRef = useRef(null);

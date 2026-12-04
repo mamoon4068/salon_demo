@@ -253,13 +253,13 @@ export default function About() {
             </p>
 
             <div className="hero-text flex flex-wrap items-center gap-4 mt-8">
-              <Link to="/services" className={button}>
+              <Link to="/#services" className={button}>
                 Explore Our Services
                 <ArrowUpRight size={18} />
               </Link>
 
               <Link
-                to="/contact"
+                to="/booking"
                 className="inline-flex items-center gap-2 text-sm font-medium border-b border-[#946c3e] pb-1 hover:text-[#946c3e] transition-colors"
               >
                 Get in Touch
@@ -412,7 +412,7 @@ export default function About() {
             </div>
 
             <Link
-              to="/services"
+              to="/services/manicurepedicure"
               className={`${button} mt-8`}
             >
               Discover More
@@ -599,9 +599,9 @@ export default function About() {
             The Delux Philosophy
           </span>
 
-          <div className="text-[#c6a779] text-7xl font-serif mt-6 leading-none">
+          {/* <div className="text-[#c6a779] text-7xl font-serif mt-6 leading-none">
             “
-          </div>
+          </div> */}
 
           <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl leading-relaxed max-w-4xl mx-auto">
             Beauty isn't about becoming someone else.
@@ -610,7 +610,7 @@ export default function About() {
             </span>
           </h2>
 
-          <div className="w-16 h-px bg-[#c6a779] mx-auto my-8" />
+          {/* <div className="w-16 h-px bg-[#c6a779] mx-auto my-8" /> */}
 
           <span className="text-sm tracking-[0.3em] uppercase">
             Delux Salon
@@ -639,7 +639,7 @@ export default function About() {
             </p>
 
             <Link
-              to="/contact"
+              to="/booking"
               className={`${button} mt-6`}
             >
               Contact Us

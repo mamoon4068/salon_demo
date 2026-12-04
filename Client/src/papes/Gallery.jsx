@@ -1,5 +1,5 @@
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 
 // Add your own Cloudinary URLs in the frontend .env file.
@@ -25,6 +25,12 @@ const categories = ["All", "Hair", "Makeup", "Skin", "Nails", "Grooming"];
 const words = ["Signature Style", "Perfect Hair", "Natural Beauty", "Bridal Glow"];
 
 export default function Gallery({ asHero = false }) {
+  useLayoutEffect(() => {
+    if (asHero) {
+      window.scrollTo({ top: 0, behavior: "instant" });
+    }
+  }, [asHero]);
+
   const Heading = asHero ? "h1" : "h2";
   const stageRef = useRef(null);
   const cardsRef = useRef([]);

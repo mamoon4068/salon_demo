@@ -93,8 +93,6 @@
 
 // export default TickerBar;
 
-
-
 import React, { useRef } from "react";
 import { Link } from "react-router-dom";
 import { Gift, ArrowRight } from "lucide-react";
@@ -109,14 +107,17 @@ const TickerBar = () => {
 
   // Ticker messages
   const messages = [
-    <>
-      New Client Special: Enjoy{" "}
-      <span className="font-semibold">30% Off</span>{" "}
-      Your First Service
-    </>,
-    "Discover Our Premium Salon Services",
-    "Look Good, Feel Great with Deluxe Salon",
-    "Reserve Your Appointment Today",
+   
+    "Experience Luxury at Deluxe Salon",
+"Transform Your Look with Expert Stylists",
+"Your Beauty, Our Passion",
+"Discover a New Level of Personal Care",
+"Refresh Your Style, Renew Your Confidence",
+"Perfect Hair, Perfect Look, Perfect You",
+"Enjoy Premium Beauty and Grooming Services",
+"Your Destination for Style and Wellness",
+"Make Every Day a Great Hair Day",
+"Elevate Your Style with Deluxe Salon",
   ];
 
   useGSAP(
@@ -127,23 +128,23 @@ const TickerBar = () => {
         return;
       }
 
-      // Vertical slider animation
+      // Horizontal slider animation
       const tl = gsap.timeline({
         repeat: -1,
       });
 
       messages.forEach((_, index) => {
         tl.to(textRef.current, {
-          y: -(index + 1) * 24,
-          duration: 0.65,
+          xPercent: -(index + 1) * 100,
+          duration: 0.6,
           delay: 2.5,
           ease: "power2.inOut",
         });
       });
 
-      // Reset without visible jumping
+      // Reset animation
       tl.set(textRef.current, {
-        y: 0,
+        xPercent: 0,
       });
     },
     { scope: tickerRef }
@@ -169,19 +170,20 @@ const TickerBar = () => {
             aria-hidden="true"
           />
 
-          {/* Vertical Text Slider */}
+          {/* Horizontal Text Slider */}
           <div
-            className="h-6 overflow-hidden
+            className="h-6 w-65 min-w-0 overflow-hidden
             text-[10px] font-medium text-white
-            sm:text-sm md:text-[15px]"
+            sm:w-92.5 sm:text-sm
+            md:w-100 md:text-[15px]"
           >
-            <div ref={textRef}>
+            <div ref={textRef} className="flex w-full">
 
               {messages.map((message, index) => (
                 <p
                   key={index}
-                  className="flex h-6 items-center
-                  justify-center whitespace-nowrap"
+                  className="flex h-6 w-full shrink-0
+                  items-center justify-center whitespace-nowrap"
                 >
                   <span>{message}</span>
                 </p>
@@ -190,8 +192,8 @@ const TickerBar = () => {
               {/* Duplicate first message for smooth looping */}
               <p
                 aria-hidden="true"
-                className="flex h-6 items-center
-                justify-center whitespace-nowrap"
+                className="flex h-6 w-full shrink-0
+                items-center justify-center whitespace-nowrap"
               >
                 <span>{messages[0]}</span>
               </p>

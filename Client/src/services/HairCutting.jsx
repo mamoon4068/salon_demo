@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import {
   Scissors,
   ArrowUpRight,
@@ -141,6 +141,10 @@ const features = [
 ];
 
 export default function HaircutStyling() {
+  useLayoutEffect(() => {
+    window.scrollTo({ top: 0, behavior: "instant" });
+  }, []);
+
   const pageRef = useRef(null);
   const cardsRef = useRef(null);
   const dialogRef = useRef(null);
